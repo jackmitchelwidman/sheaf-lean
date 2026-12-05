@@ -161,7 +161,7 @@ theorem cob_eq_zero_of_energy_eq_zero (hw : ∀ e, 0 < w e) (x : V → K)
   · simpa using pow_eq_zero_iff (n := 2) (by norm_num) |>.1 h0
 
 /-- With positive weights the kernel of the Laplacian is exactly the kernel of the coboundary:
-`ker L = H⁰`, so `kerDim` counts independent agreements. -/
+`ker L = H⁰`. -/
 theorem lap_eq_zero_iff (hw : ∀ e, 0 < w e) (x : V → K) :
     lap src tgt w x = 0 ↔ cob src tgt x = 0 := by
   constructor
